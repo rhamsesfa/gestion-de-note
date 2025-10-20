@@ -1,0 +1,77 @@
+@import '../font/Bahnschrift/styles.scss';
+$color1 : #606060;
+$color2 : #06ACEE;
+$color3 : #E5E5E5;
+.admin{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Bahnschrift Regular', sans-serif;
+    background-size: cover;
+    color: $color1;
+    &-left{
+        width:500px;
+        background: url('../img/backAdmin.png');
+        background-size: cover;
+        height: 100vh;
+        display: flex;
+        flex-direction: column-reverse;
+        &-nav{
+            color: #fff;
+            width: 100%;
+            margin-bottom: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: start;
+            flex-direction: column;
+            padding-left: 150px;
+        }
+        &-footer{
+            color: #fff;
+            width: 100%;
+            padding-bottom: 20px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            &-link{
+                text-decoration: none;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.5rem;
+                font-weight: 200;
+                &-icon {
+                    width: 20px !important;
+                    height: 20px !important;
+                    fill: #ffffff; // ✅ change la couleur du SVG
+                    transition: fill 0.3s ease;
+
+                    &:hover {
+                        fill: #ff6600; // ✅ couleur au survol
+                    }
+                }
+                span{
+                    padding-left: 10px;
+                }
+            }
+            &-separator{
+                height: 1px;
+                background-color: #fff;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                width: 80%;
+            }
+            &-copyright{
+                font-stretch: condensed;
+            }
+
+        }
+    }
+    &-right{
+        width: calc(100% - 500px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

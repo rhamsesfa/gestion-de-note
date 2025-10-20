@@ -1,0 +1,166 @@
+@import '../font/Bahnschrift/styles.scss';
+$color1 : #606060;
+.signup{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Bahnschrift', sans-serif;
+    &-left{
+        width:680px;
+        background: url('../img/backSignup.png');
+        background-size: cover;
+        height: 100vh;
+        display: flex;
+        flex-direction: column-reverse;
+        &-footer{
+            color: #fff;
+            width: 73%;
+            padding-bottom: 20px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            &-link{
+                text-decoration: none;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.5rem;
+                &-icon {
+                    width: 28px !important;
+                    height: 28px !important;
+                    fill: #ffffff; // ✅ change la couleur du SVG
+                    transition: fill 0.3s ease;
+
+                    &:hover {
+                        fill: #ff6600; // ✅ couleur au survol
+                    }
+                }
+                span{
+                    padding-left: 10px;
+                }
+            }
+            &-separator{
+                height: 1px;
+                background-color: #fff;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                width: 80%;
+            }
+            &-copyright{
+                font-stretch: condensed;
+            }
+
+        }
+    }
+    &-right{
+        width: calc(100% - 680px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        h1{
+            text-align: center;
+            color: $color1;
+            font-weight: bold;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+        &-form{
+            width: 90%;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            &-div{
+                margin-top: 10px;
+                margin-bottom: 10px;
+                width: 80%;
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+            }
+            &-input{
+                width: 100%;
+                max-width: 600px;
+                height: 70px;
+                padding-left: 15px;
+                font-size: 1.3rem;
+                font-weight: 400;
+                border: unset;
+                background: #E5E5E5;
+                border-radius: 10px;
+                &:focus-visible{
+                    border: unset !important;
+                    outline: unset;
+                }
+            }
+        }
+    }
+    .customU{
+        display: flex;
+        width: 100%;
+        max-width: 600px;
+        align-items: center;
+        span{
+            padding-left: 15px;
+            font-size: 1.3rem;
+        }
+    }
+    .customU1{
+        display: flex;
+        width: 100%;
+        max-width: 600px;
+        align-items: center;
+        justify-content: end;
+        &-button{
+            font-size: 1.3rem;
+            height: 70px;
+            border-radius: 10px;
+            border: unset;
+            background-color: #06ACEE;
+            width: 200px;
+            color: #fff;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+    }
+    .customU2{
+        display: flex;
+        width: 100%;
+        max-width: 600px;
+        align-items: center;
+        justify-content: space-between;
+        &-tiret{
+            height: 5px;
+            width: calc(50% - 20px);
+            background-color: #E5E5E5;
+        }
+    }
+    .button-google{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 1.3rem;
+        height: 70px;
+        border-radius: 10px;
+        border: unset;
+        padding-left: 20px;
+        padding-right: 20px;
+        width: 350px;
+        background-color: #E6F8FD;
+        &-span{
+            padding-left: 15px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            border-left: 5px solid #CFF0FD;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #606060;
+        }
+        .google{
+            width: 40px !important;
+            height: 40px !important;
+            margin-right: 5px;
+        }
+    }
+}
